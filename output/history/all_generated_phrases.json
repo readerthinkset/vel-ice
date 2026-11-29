@@ -26151,7 +26151,28 @@
       "transliteration": "Reyndu aftur, viðleitnin skiptir máli.",
       "category": "Perseverance",
       "generated_at": "2026-11-29T11:25:42.756075"
+    },
+    {
+      "english": "I’m safe, and I feel better.",
+      "icelandic": "Ég er örugg, og mér líður betur.",
+      "transliteration": "Ég er örugg, og mér líður betur.",
+      "category": "Happiness",
+      "generated_at": "2026-11-29T18:34:28.147271"
+    },
+    {
+      "english": "Today feels light, in a good way.",
+      "icelandic": "Í dag líður mér létt, á góðan hátt.",
+      "transliteration": "Í dag líður mér létt, á góðan hátt.",
+      "category": "Happiness",
+      "generated_at": "2026-11-29T18:34:28.147284"
+    },
+    {
+      "english": "Joy is showing up, quietly.",
+      "icelandic": "Gleðin er að skjóta upp kollinum, hljótt.",
+      "transliteration": "Gleðin er að skjóta upp kollinum, hljótt.",
+      "category": "Happiness",
+      "generated_at": "2026-11-29T18:34:28.147286"
     }
   ],
-  "last_updated": "2026-11-29T11:25:42.756076"
+  "last_updated": "2026-11-29T18:34:28.147288"
 }
