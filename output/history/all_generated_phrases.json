@@ -26214,7 +26214,28 @@
       "transliteration": "Andaðu frá, svo segðu næsta orð.",
       "category": "Growth",
       "generated_at": "2026-11-30T12:52:06.594940"
+    },
+    {
+      "english": "Sit down, and read the text.",
+      "icelandic": "Setstu, og lesðu textann.",
+      "transliteration": "SEtstu, og LESðu TEXtann",
+      "category": "Education",
+      "generated_at": "2026-11-30T23:10:55.286105"
+    },
+    {
+      "english": "Repeat it, until it feels easy.",
+      "icelandic": "Endurtaktu, þar til þetta verður auðvelt.",
+      "transliteration": "En-dur-TAKtu, þar TIL þetta VERður AUðvelt",
+      "category": "Education",
+      "generated_at": "2026-11-30T23:10:55.286117"
+    },
+    {
+      "english": "Ask a question, don’t be shy.",
+      "icelandic": "Spyrðu spurningar, ekki vera feimin(n).",
+      "transliteration": "SPYRðu spürNingar, ekki VERa FÉiminn",
+      "category": "Education",
+      "generated_at": "2026-11-30T23:10:55.286119"
     }
   ],
-  "last_updated": "2026-11-30T12:52:06.594942"
+  "last_updated": "2026-11-30T23:10:55.286121"
 }
