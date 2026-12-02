@@ -26298,7 +26298,28 @@
       "transliteration": "Borðaðu almennilega máltíð, líttu vel út",
       "category": "Health",
       "generated_at": "2026-12-02T07:37:53.452162"
+    },
+    {
+      "english": "I’m sorry. I want to make it right.",
+      "icelandic": "Fyrirgefðu, ég vil bæta fyrir.",
+      "transliteration": "Fyrirgefðu, ég vil bæta fyrir.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-02T17:22:27.075464"
+    },
+    {
+      "english": "I messed up, and I’m truly sorry.",
+      "icelandic": "Ég klúðraði þessu, og ég er miður sín.",
+      "transliteration": "Ég klúðraði þessu, og ég er miður sín.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-02T17:22:27.075478"
+    },
+    {
+      "english": "I understand, and I accept responsibility.",
+      "icelandic": "Ég skil, og ég tek ábyrgð.",
+      "transliteration": "Ég skil, og ég tek ábyrgð.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-02T17:22:27.075479"
     }
   ],
-  "last_updated": "2026-12-02T07:37:53.452164"
+  "last_updated": "2026-12-02T17:22:27.075480"
 }
