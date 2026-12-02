@@ -26277,7 +26277,28 @@
       "transliteration": "Byrjaðu neyðarsjóð, bara ef eitthvað gerist.",
       "category": "Finance",
       "generated_at": "2026-12-01T20:20:36.088199"
+    },
+    {
+      "english": "Wash your hands, stay healthy.",
+      "icelandic": "Þvoðu hendur, vertu heilbrigð.",
+      "transliteration": "Þvoðu hendur, vertu heilbrigð",
+      "category": "Health",
+      "generated_at": "2026-12-02T07:37:53.452145"
+    },
+    {
+      "english": "Take a short break, stretch a bit.",
+      "icelandic": "Taktu stutta hléð, teygðu aðeins.",
+      "transliteration": "Taktu stutta hléð, teygðu aðeins",
+      "category": "Health",
+      "generated_at": "2026-12-02T07:37:53.452159"
+    },
+    {
+      "english": "Eat a real meal, feel satisfied.",
+      "icelandic": "Borðaðu almennilega máltíð, líttu vel út.",
+      "transliteration": "Borðaðu almennilega máltíð, líttu vel út",
+      "category": "Health",
+      "generated_at": "2026-12-02T07:37:53.452162"
     }
   ],
-  "last_updated": "2026-12-01T20:20:36.088201"
+  "last_updated": "2026-12-02T07:37:53.452164"
 }
