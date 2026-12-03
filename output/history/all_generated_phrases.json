@@ -26361,7 +26361,28 @@
       "transliteration": "Haltu áfram, þrátt fyrir óþægindin.",
       "category": "Courage",
       "generated_at": "2026-12-03T12:21:57.913592"
+    },
+    {
+      "english": "Turn right at the intersection, please.",
+      "icelandic": "Beygðu til hægri í gatnamótunum, takk.",
+      "transliteration": "Beygðu til hægri í gatnamótunum, takk.",
+      "category": "Directions",
+      "generated_at": "2026-12-03T21:28:00.246028"
+    },
+    {
+      "english": "Walk straight ahead, don’t turn.",
+      "icelandic": "Gakk beint áfram, ekki beygja.",
+      "transliteration": "Gakk beint áfram, ekki beygja.",
+      "category": "Directions",
+      "generated_at": "2026-12-03T21:28:00.246041"
+    },
+    {
+      "english": "Go left, then look for the sign.",
+      "icelandic": "Farðu til vinstri, svo skaltu finna skiltið.",
+      "transliteration": "Farðu til vinstri, svo skaltu finna skiltið.",
+      "category": "Directions",
+      "generated_at": "2026-12-03T21:28:00.246043"
     }
   ],
-  "last_updated": "2026-12-03T12:21:57.913594"
+  "last_updated": "2026-12-03T21:28:00.246045"
 }
