@@ -26340,7 +26340,28 @@
       "transliteration": "Hér er fyrir góðan mat og góða félaga.",
       "category": "Holidays",
       "generated_at": "2026-12-03T01:30:56.118554"
+    },
+    {
+      "english": "Say hello, even if you’re nervous.",
+      "icelandic": "Segðu bless, jafnvel þótt þú sért kvíðin.",
+      "transliteration": "Segðu bless, jafnvel þótt þú sért kvíðin.",
+      "category": "Courage",
+      "generated_at": "2026-12-03T12:21:57.913574"
+    },
+    {
+      "english": "Ask the question, even when it’s hard.",
+      "icelandic": "Spyrðu spurningarinnar, jafnvel þegar það er erfitt.",
+      "transliteration": "Spyrðu spurningarinnar, jafnvel þegar það er erfitt.",
+      "category": "Courage",
+      "generated_at": "2026-12-03T12:21:57.913591"
+    },
+    {
+      "english": "Keep going, despite the uncomfortable feeling.",
+      "icelandic": "Haltu áfram, þrátt fyrir óþægindin.",
+      "transliteration": "Haltu áfram, þrátt fyrir óþægindin.",
+      "category": "Courage",
+      "generated_at": "2026-12-03T12:21:57.913592"
     }
   ],
-  "last_updated": "2026-12-03T01:30:56.118556"
+  "last_updated": "2026-12-03T12:21:57.913594"
 }
