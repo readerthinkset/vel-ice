@@ -26382,7 +26382,28 @@
       "transliteration": "Farðu til vinstri, svo skaltu finna skiltið.",
       "category": "Directions",
       "generated_at": "2026-12-03T21:28:00.246043"
+    },
+    {
+      "english": "It might rain later today.",
+      "icelandic": "Það gæti rignt seinna í dag.",
+      "transliteration": "Thað gæti rignt seinnai dag",
+      "category": "Weather",
+      "generated_at": "2026-12-04T03:51:11.235636"
+    },
+    {
+      "english": "The sky is clearing up now.",
+      "icelandic": "Það bjartnar á himninum núna.",
+      "transliteration": "Það bjartnar a himninum núna",
+      "category": "Weather",
+      "generated_at": "2026-12-04T03:51:11.235648"
+    },
+    {
+      "english": "There’s a shower on the way.",
+      "icelandic": "Það er útsmellur á leiðinni.",
+      "transliteration": "Það er utsmellur a leidinni",
+      "category": "Weather",
+      "generated_at": "2026-12-04T03:51:11.235650"
     }
   ],
-  "last_updated": "2026-12-03T21:28:00.246045"
+  "last_updated": "2026-12-04T03:51:11.235651"
 }
