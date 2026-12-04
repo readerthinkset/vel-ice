@@ -26424,7 +26424,28 @@
       "transliteration": "Ég finn lykt af reyk, eitthvað brennur.",
       "category": "Emergency",
       "generated_at": "2026-12-04T11:00:07.197541"
+    },
+    {
+      "english": "Bide your time, it’ll pass.",
+      "icelandic": "Þú þarft að bíða, þetta líður hjá.",
+      "transliteration": "Þú þarft að bíða, þetta líður hjá.",
+      "category": "Patience",
+      "generated_at": "2026-12-04T18:47:28.076073"
+    },
+    {
+      "english": "Take it slow, step by step.",
+      "icelandic": "Taktu þetta rólega, skref fyrir skref.",
+      "transliteration": "Taktu þetta rólega, skref fyrir skref.",
+      "category": "Patience",
+      "generated_at": "2026-12-04T18:47:28.076084"
+    },
+    {
+      "english": "Keep going, even if it’s hard.",
+      "icelandic": "Haltu áfram, þó þetta sé erfitt.",
+      "transliteration": "Haltu áfram, þó þetta sé erfitt.",
+      "category": "Patience",
+      "generated_at": "2026-12-04T18:47:28.076086"
     }
   ],
-  "last_updated": "2026-12-04T11:00:07.197543"
+  "last_updated": "2026-12-04T18:47:28.076088"
 }
