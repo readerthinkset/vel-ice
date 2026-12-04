@@ -26403,7 +26403,28 @@
       "transliteration": "Það er utsmellur a leidinni",
       "category": "Weather",
       "generated_at": "2026-12-04T03:51:11.235650"
+    },
+    {
+      "english": "Please help me, I fell down.",
+      "icelandic": "Hjálpið mér, ég féll.",
+      "transliteration": "Hjálpið mér, ég féll.",
+      "category": "Emergency",
+      "generated_at": "2026-12-04T11:00:07.197527"
+    },
+    {
+      "english": "Are you hurt, or okay?",
+      "icelandic": "Ertu slasaður, eða allt í lagi?",
+      "transliteration": "Ertu slasaður, eða allt í lagi?",
+      "category": "Emergency",
+      "generated_at": "2026-12-04T11:00:07.197539"
+    },
+    {
+      "english": "I smell smoke, something is burning.",
+      "icelandic": "Ég finn lykt af reyk, eitthvað brennur.",
+      "transliteration": "Ég finn lykt af reyk, eitthvað brennur.",
+      "category": "Emergency",
+      "generated_at": "2026-12-04T11:00:07.197541"
     }
   ],
-  "last_updated": "2026-12-04T03:51:11.235651"
+  "last_updated": "2026-12-04T11:00:07.197543"
 }
