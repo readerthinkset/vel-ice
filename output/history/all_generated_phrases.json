@@ -26466,7 +26466,28 @@
       "transliteration": "Notaðu það sem þú kannt, án áhyggja",
       "category": "Purpose",
       "generated_at": "2026-12-05T03:31:33.219627"
+    },
+    {
+      "english": "I’ll take one more coffee, please.",
+      "icelandic": "Ég tek einn kaffi í viðbót, takk.",
+      "transliteration": "Ég tek einn kafi í viðbót, takk.",
+      "category": "Numbers",
+      "generated_at": "2026-12-05T11:27:21.052997"
+    },
+    {
+      "english": "Give me two tickets for tonight.",
+      "icelandic": "Gefðu mér tvo miða fyrir kvöldið.",
+      "transliteration": "Gefðu mér tvo miða fyrir kvöldið.",
+      "category": "Numbers",
+      "generated_at": "2026-12-05T11:27:21.053012"
+    },
+    {
+      "english": "We need three chairs for everyone.",
+      "icelandic": "Við þurfum þrjá stóla fyrir alla.",
+      "transliteration": "Við þurfum þrjá stóla fyrir alla.",
+      "category": "Numbers",
+      "generated_at": "2026-12-05T11:27:21.053014"
     }
   ],
-  "last_updated": "2026-12-05T03:31:33.219629"
+  "last_updated": "2026-12-05T11:27:21.053015"
 }
