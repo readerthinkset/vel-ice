@@ -26487,7 +26487,28 @@
       "transliteration": "Við þurfum þrjá stóla fyrir alla.",
       "category": "Numbers",
       "generated_at": "2026-12-05T11:27:21.053014"
+    },
+    {
+      "english": "I care about you, deeply.",
+      "icelandic": "Mér þykir vænt um þig, innilega.",
+      "transliteration": "Mer þykir vænt um þig, innilega",
+      "category": "Relationships",
+      "generated_at": "2026-12-05T18:40:56.211854"
+    },
+    {
+      "english": "You make my day better.",
+      "icelandic": "Þú gerir daginn minn betri.",
+      "transliteration": "þú gerir daginn minn betri",
+      "category": "Relationships",
+      "generated_at": "2026-12-05T18:40:56.211866"
+    },
+    {
+      "english": "I can talk to you anytime.",
+      "icelandic": "Ég get talað við þig hvenær sem er.",
+      "transliteration": "ég get talað við þig hvenær sem er",
+      "category": "Relationships",
+      "generated_at": "2026-12-05T18:40:56.211868"
     }
   ],
-  "last_updated": "2026-12-05T11:27:21.053015"
+  "last_updated": "2026-12-05T18:40:56.211870"
 }
