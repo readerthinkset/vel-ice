@@ -26550,7 +26550,28 @@
       "transliteration": "Ég er að hlusta, segðu það sem þú vilt.",
       "category": "Kindness",
       "generated_at": "2026-12-06T11:19:10.015243"
+    },
+    {
+      "english": "Your effort shows, keep going.",
+      "icelandic": "Viðleitnin þín sést, haltu áfram.",
+      "transliteration": "VIDleitnin thín sést, haltu áfram",
+      "category": "Success",
+      "generated_at": "2026-12-06T18:35:40.096143"
+    },
+    {
+      "english": "Take a breath, answer anyway.",
+      "icelandic": "Taktu andann, svaraðu samt.",
+      "transliteration": "Taktu andaNN, svArapðu samt",
+      "category": "Success",
+      "generated_at": "2026-12-06T18:35:40.096157"
+    },
+    {
+      "english": "It’s okay to pause and think.",
+      "icelandic": "Það er í lagi að stoppa.",
+      "transliteration": "Tha er í lagi ad stoppa",
+      "category": "Success",
+      "generated_at": "2026-12-06T18:35:40.096159"
     }
   ],
-  "last_updated": "2026-12-06T11:19:10.015244"
+  "last_updated": "2026-12-06T18:35:40.096161"
 }
