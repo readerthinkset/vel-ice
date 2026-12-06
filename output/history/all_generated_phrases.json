@@ -26529,7 +26529,28 @@
       "transliteration": "Uppfæruðu öppin, þú finnur hrauðann",
       "category": "Technology",
       "generated_at": "2026-12-06T03:09:50.938532"
+    },
+    {
+      "english": "You’re welcome, I’m glad you’re here.",
+      "icelandic": "Þú ert velkomin, ég er ánægð með þig.",
+      "transliteration": "Þú ert velkomin, ég er ánægð með þig.",
+      "category": "Kindness",
+      "generated_at": "2026-12-06T11:19:10.015227"
+    },
+    {
+      "english": "Take your time, I’ll wait for you.",
+      "icelandic": "Taktu þér tíma, ég bíð eftir þér.",
+      "transliteration": "Taktu þér tíma, ég bíð eftir þér.",
+      "category": "Kindness",
+      "generated_at": "2026-12-06T11:19:10.015241"
+    },
+    {
+      "english": "I’m listening, go ahead and speak.",
+      "icelandic": "Ég er að hlusta, segðu það sem þú vilt.",
+      "transliteration": "Ég er að hlusta, segðu það sem þú vilt.",
+      "category": "Kindness",
+      "generated_at": "2026-12-06T11:19:10.015243"
     }
   ],
-  "last_updated": "2026-12-06T03:09:50.938533"
+  "last_updated": "2026-12-06T11:19:10.015244"
 }
