@@ -26571,7 +26571,28 @@
       "transliteration": "Tha er í lagi ad stoppa",
       "category": "Success",
       "generated_at": "2026-12-06T18:35:40.096159"
+    },
+    {
+      "english": "Let’s tackle the next task together.",
+      "icelandic": "Skulum taka næsta verkefni saman.",
+      "transliteration": "Skulum taka næsta verkefni saman.",
+      "category": "Work",
+      "generated_at": "2026-12-07T03:15:45.564179"
+    },
+    {
+      "english": "What’s the status on your side?",
+      "icelandic": "Hver er staðan hjá þér?",
+      "transliteration": "Hver er staðan hjá thér?",
+      "category": "Work",
+      "generated_at": "2026-12-07T03:15:45.564194"
+    },
+    {
+      "english": "I’ll review this, then I’ll proceed.",
+      "icelandic": "Ég skoða þetta, svo fer ég áfram.",
+      "transliteration": "Ég skoða þetta, svo fer ég áfram.",
+      "category": "Work",
+      "generated_at": "2026-12-07T03:15:45.564196"
     }
   ],
-  "last_updated": "2026-12-06T18:35:40.096161"
+  "last_updated": "2026-12-07T03:15:45.564198"
 }
