@@ -26676,7 +26676,28 @@
       "transliteration": "Hjartað mitt er létt í dag, alveg",
       "category": "Joy",
       "generated_at": "2026-12-08T13:55:31.615681"
+    },
+    {
+      "english": "I feel happy, for no big reason.",
+      "icelandic": "Mér líður hamingjusamlega, án sérstakrar ástæðu.",
+      "transliteration": "Mer líður hæmingjusamlega án sérstakrar ástæðu",
+      "category": "Feelings",
+      "generated_at": "2026-12-08T21:48:44.787994"
+    },
+    {
+      "english": "I’m a little homesick today, somehow.",
+      "icelandic": "Ég sakna heimilisins aðeins í dag.",
+      "transliteration": "ég sakna heimilisins aðeins í dag",
+      "category": "Feelings",
+      "generated_at": "2026-12-08T21:48:44.788011"
+    },
+    {
+      "english": "Tension is easing, bit by bit.",
+      "icelandic": "Spenningurinn slaknar, smátt og smátt.",
+      "transliteration": "Spenningurinn slaknar smátt og smátt",
+      "category": "Feelings",
+      "generated_at": "2026-12-08T21:48:44.788013"
     }
   ],
-  "last_updated": "2026-12-08T13:55:31.615683"
+  "last_updated": "2026-12-08T21:48:44.788015"
 }
