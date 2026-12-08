@@ -26634,7 +26634,28 @@
       "transliteration": "Þakk-læti mý-kir á- hyggjur, jafn-vel á erfiðum dögum.",
       "category": "Wisdom",
       "generated_at": "2026-12-07T23:39:54.379051"
+    },
+    {
+      "english": "How much for this, please?",
+      "icelandic": "Hvað kostar þetta, vinsamlega?",
+      "transliteration": "Hva›a kostar þetta, vinsamlega?",
+      "category": "Shopping",
+      "generated_at": "2026-12-08T07:31:21.189943"
+    },
+    {
+      "english": "Can I pay with card here?",
+      "icelandic": "Get ég borgað með korti hér?",
+      "transliteration": "Get ég borgað með korti hér?",
+      "category": "Shopping",
+      "generated_at": "2026-12-08T07:31:21.189961"
+    },
+    {
+      "english": "Do you have this in stock?",
+      "icelandic": "Er þetta til á lager?",
+      "transliteration": "Er þetta til á lager?",
+      "category": "Shopping",
+      "generated_at": "2026-12-08T07:31:21.189963"
     }
   ],
-  "last_updated": "2026-12-07T23:39:54.379054"
+  "last_updated": "2026-12-08T07:31:21.189965"
 }
