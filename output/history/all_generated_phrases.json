@@ -26718,7 +26718,28 @@
       "transliteration": "Þú lætur hversdagslífið líða betur.",
       "category": "Friendship",
       "generated_at": "2026-12-09T06:35:46.493687"
+    },
+    {
+      "english": "Right now, I’m on my way.",
+      "icelandic": "Strax er ég á leiðinni.",
+      "transliteration": "Straaks er ég á leiðinni.",
+      "category": "Time",
+      "generated_at": "2026-12-09T15:54:10.407255"
+    },
+    {
+      "english": "In a minute, we’ll start eating.",
+      "icelandic": "Á einni mínútu byrjum að borða.",
+      "transliteration": "Á einni mínútu byrjum að borða.",
+      "category": "Time",
+      "generated_at": "2026-12-09T15:54:10.407267"
+    },
+    {
+      "english": "After work, let’s meet downtown.",
+      "icelandic": "Eftir vinnu skulum við hitta í miðbæ.",
+      "transliteration": "Eftir vinnu skulum við hitta í miðbæ.",
+      "category": "Time",
+      "generated_at": "2026-12-09T15:54:10.407269"
     }
   ],
-  "last_updated": "2026-12-09T06:35:46.493689"
+  "last_updated": "2026-12-09T15:54:10.407271"
 }
