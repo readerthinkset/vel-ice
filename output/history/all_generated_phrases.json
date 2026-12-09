@@ -26697,7 +26697,28 @@
       "transliteration": "Spenningurinn slaknar smátt og smátt",
       "category": "Feelings",
       "generated_at": "2026-12-08T21:48:44.788013"
+    },
+    {
+      "english": "I’m glad you’re my friend.",
+      "icelandic": "Ég er fegin að þú sért vinur minn.",
+      "transliteration": "Eg er fæg in að þú sért vinur minn.",
+      "category": "Friendship",
+      "generated_at": "2026-12-09T06:35:46.493669"
+    },
+    {
+      "english": "Thanks for listening when I talk.",
+      "icelandic": "Takk fyrir að hlusta þegar ég tala.",
+      "transliteration": "Takk fyrir að hlusta þegar eg tala.",
+      "category": "Friendship",
+      "generated_at": "2026-12-09T06:35:46.493685"
+    },
+    {
+      "english": "You make everyday life feel lighter.",
+      "icelandic": "Þú lætur hversdagslífið líða betur.",
+      "transliteration": "Þú lætur hversdagslífið líða betur.",
+      "category": "Friendship",
+      "generated_at": "2026-12-09T06:35:46.493687"
     }
   ],
-  "last_updated": "2026-12-08T21:48:44.788015"
+  "last_updated": "2026-12-09T06:35:46.493689"
 }
