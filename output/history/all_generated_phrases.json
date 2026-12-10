@@ -26760,7 +26760,28 @@
       "transliteration": "Brúni björnin stígur hljóðlega í reyrinn",
       "category": "Animals",
       "generated_at": "2026-12-10T00:40:10.819369"
+    },
+    {
+      "english": "Listen first, then answer naturally.",
+      "icelandic": "Klausntu fyrst, svo svaraðu náttúrulega.",
+      "transliteration": "Klausntu fyrst, svo svaraðu naðkvæmlega.",
+      "category": "Education",
+      "generated_at": "2026-12-10T10:18:20.155716"
+    },
+    {
+      "english": "Read the sentence, then say it.",
+      "icelandic": "Lestu setninguna, svo segðu hana.",
+      "transliteration": "Lestu setninguna, svo segðu hana.",
+      "category": "Education",
+      "generated_at": "2026-12-10T10:18:20.155730"
+    },
+    {
+      "english": "Try one new word today, please.",
+      "icelandic": "Prófaðu eitt nýtt orð í dag.",
+      "transliteration": "Prófaðu eitt nýtt orð í dag.",
+      "category": "Education",
+      "generated_at": "2026-12-10T10:18:20.155731"
     }
   ],
-  "last_updated": "2026-12-10T00:40:10.819371"
+  "last_updated": "2026-12-10T10:18:20.155733"
 }
