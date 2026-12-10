@@ -26739,7 +26739,28 @@
       "transliteration": "Eftir vinnu skulum við hitta í miðbæ.",
       "category": "Time",
       "generated_at": "2026-12-09T15:54:10.407269"
+    },
+    {
+      "english": "A curious seal pops up near us.",
+      "icelandic": "Hinn forvitni selur stígur upp nálægt okkur.",
+      "transliteration": "Hin forvitni selur stígur upp nálægt okkur",
+      "category": "Animals",
+      "generated_at": "2026-12-10T00:40:10.819351"
+    },
+    {
+      "english": "A fox leaves quick pawprints in snow.",
+      "icelandic": "Refurinn skilur eftir fljót spor í snjó.",
+      "transliteration": "Refurinn skilur eftir fljót spor í snjó",
+      "category": "Animals",
+      "generated_at": "2026-12-10T00:40:10.819367"
+    },
+    {
+      "english": "A brown bear steps softly through reeds.",
+      "icelandic": "Brúni björnin stígur hljóðlega í reyrinn.",
+      "transliteration": "Brúni björnin stígur hljóðlega í reyrinn",
+      "category": "Animals",
+      "generated_at": "2026-12-10T00:40:10.819369"
     }
   ],
-  "last_updated": "2026-12-09T15:54:10.407271"
+  "last_updated": "2026-12-10T00:40:10.819371"
 }
