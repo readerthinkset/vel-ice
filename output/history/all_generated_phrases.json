@@ -26802,7 +26802,28 @@
       "transliteration": "Segðu það af öryggi, svo stilltu varlega.",
       "category": "Motivation",
       "generated_at": "2026-12-10T17:38:46.336977"
+    },
+    {
+      "english": "I’d love soup, something warm, please.",
+      "icelandic": "Ég vil fá súpu, heita og góða.",
+      "transliteration": "Jég vil fá súpu, heita og góða",
+      "category": "Food",
+      "generated_at": "2026-12-11T03:06:23.457898"
+    },
+    {
+      "english": "This bread is crispy, and so fresh.",
+      "icelandic": "Þetta brauð er stökkt og ferskt.",
+      "transliteration": "þetta brauð er stökkt og ferskt",
+      "category": "Food",
+      "generated_at": "2026-12-11T03:06:23.457916"
+    },
+    {
+      "english": "Can I have butter, please, just a bit?",
+      "icelandic": "Get ég fengið smjör, takk, smá?",
+      "transliteration": "Get ég fengið smjör, takk, smá",
+      "category": "Food",
+      "generated_at": "2026-12-11T03:06:23.457917"
     }
   ],
-  "last_updated": "2026-12-10T17:38:46.336980"
+  "last_updated": "2026-12-11T03:06:23.457919"
 }
