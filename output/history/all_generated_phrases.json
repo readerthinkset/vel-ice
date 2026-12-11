@@ -26823,7 +26823,28 @@
       "transliteration": "Get ég fengið smjör, takk, smá",
       "category": "Food",
       "generated_at": "2026-12-11T03:06:23.457917"
+    },
+    {
+      "english": "Hello, how are you doing today?",
+      "icelandic": "Hæ, hvernig gengur hjá þér í dag?",
+      "transliteration": "Hæ, hvernig gengur hjá þér í dag?",
+      "category": "Greetings",
+      "generated_at": "2026-12-11T11:30:38.454466"
+    },
+    {
+      "english": "Hi there, hope you’re feeling good.",
+      "icelandic": "Hæ, vonandi líður þér vel.",
+      "transliteration": "Hæ, vonandi líður þér vel",
+      "category": "Greetings",
+      "generated_at": "2026-12-11T11:30:38.454481"
+    },
+    {
+      "english": "Good morning, I’m glad to see you.",
+      "icelandic": "Góðan dag, ég er feginn að sjá þig.",
+      "transliteration": "Góðan dag, ég er feginn að sjá þig",
+      "category": "Greetings",
+      "generated_at": "2026-12-11T11:30:38.454483"
     }
   ],
-  "last_updated": "2026-12-11T03:06:23.457919"
+  "last_updated": "2026-12-11T11:30:38.454485"
 }
