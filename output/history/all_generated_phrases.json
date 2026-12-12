@@ -26886,7 +26886,28 @@
       "transliteration": "Byrjaðu einfalt, eitt orð í einu.",
       "category": "Confidence",
       "generated_at": "2026-12-12T03:05:29.824499"
+    },
+    {
+      "english": "I can breathe, and things will ease.",
+      "icelandic": "Ég get andað, og allt fer rólega.",
+      "transliteration": "Ég get andað, og allt fer rólega.",
+      "category": "Hope",
+      "generated_at": "2026-12-12T11:48:50.184574"
+    },
+    {
+      "english": "Even so, tomorrow may bring better news.",
+      "icelandic": "En samt getur morgundagurinn fært betri tíðindi.",
+      "transliteration": "En samt getur morgundagurinn fært betri tíðindi.",
+      "category": "Hope",
+      "generated_at": "2026-12-12T11:48:50.184587"
+    },
+    {
+      "english": "We’ll meet again, with lighter hearts.",
+      "icelandic": "Við hittumst aftur, með léttari hjörtum.",
+      "transliteration": "Við hittumst aftur, með léttari hjörtum.",
+      "category": "Hope",
+      "generated_at": "2026-12-12T11:48:50.184589"
     }
   ],
-  "last_updated": "2026-12-12T03:05:29.824501"
+  "last_updated": "2026-12-12T11:48:50.184591"
 }
