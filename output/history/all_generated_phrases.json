@@ -26865,7 +26865,28 @@
       "transliteration": "Ég brosi, og allt mýkist.",
       "category": "Happiness",
       "generated_at": "2026-12-11T19:27:37.008945"
+    },
+    {
+      "english": "You’ve got this, say it smoothly.",
+      "icelandic": "Þú getur þetta, segðu það slétt.",
+      "transliteration": "Þú getur þetta, segðu það slétt.",
+      "category": "Confidence",
+      "generated_at": "2026-12-12T03:05:29.824480"
+    },
+    {
+      "english": "Take a breath, then say it.",
+      "icelandic": "Taktu andann, svo segðu það.",
+      "transliteration": "Taktu andann, svo segðu það.",
+      "category": "Confidence",
+      "generated_at": "2026-12-12T03:05:29.824496"
+    },
+    {
+      "english": "Start simple, one word at a time.",
+      "icelandic": "Byrjaðu einfalt, eitt orð í einu.",
+      "transliteration": "Byrjaðu einfalt, eitt orð í einu.",
+      "category": "Confidence",
+      "generated_at": "2026-12-12T03:05:29.824499"
     }
   ],
-  "last_updated": "2026-12-11T19:27:37.008946"
+  "last_updated": "2026-12-12T03:05:29.824501"
 }
