@@ -26928,7 +26928,28 @@
       "transliteration": "GREiddu þér FYRST, SO eyðirðu því sem er Áftir.",
       "category": "Finance",
       "generated_at": "2026-12-12T17:40:14.257409"
+    },
+    {
+      "english": "Could we get a basket of bread?",
+      "icelandic": "Gætum við fengið brauðkörfu?",
+      "transliteration": "Gætm við fékk brauðkörfu?",
+      "category": "Restaurant",
+      "generated_at": "2026-12-13T01:52:03.305553"
+    },
+    {
+      "english": "Do you have a kids' menu?",
+      "icelandic": "Er með matseðil fyrir börn?",
+      "transliteration": "Er með matseðil fyrir börn?",
+      "category": "Restaurant",
+      "generated_at": "2026-12-13T01:52:03.305567"
+    },
+    {
+      "english": "What comes with the main dish?",
+      "icelandic": "Hvað fylgir aðalréttinum?",
+      "transliteration": "Hvað fylgir aðalréttinum?",
+      "category": "Restaurant",
+      "generated_at": "2026-12-13T01:52:03.305569"
     }
   ],
-  "last_updated": "2026-12-12T17:40:14.257410"
+  "last_updated": "2026-12-13T01:52:03.305571"
 }
