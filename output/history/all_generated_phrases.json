@@ -27012,7 +27012,28 @@
       "transliteration": "Segðu það skýrt, svo andaðu frá",
       "category": "Growth",
       "generated_at": "2026-12-14T01:37:26.173303"
+    },
+    {
+      "english": "These jeans fit me just right.",
+      "icelandic": "Þessir buxur passa mér fullkomlega.",
+      "transliteration": "Þessir buxur passa mér fullkomlega.",
+      "category": "Clothes",
+      "generated_at": "2026-12-14T09:58:14.760959"
+    },
+    {
+      "english": "That sweater itches a little, sorry.",
+      "icelandic": "Þessi peysa klæjar aðeins, afsakaðu.",
+      "transliteration": "Þessi peysa klæjar aðeins, afsakaðu.",
+      "category": "Clothes",
+      "generated_at": "2026-12-14T09:58:14.760974"
+    },
+    {
+      "english": "I love these socks with stripes.",
+      "icelandic": "Mér finnst þessir sokkar með röndum svo flottir.",
+      "transliteration": "Mér finnst þessir sokkar með röndum svo flottir.",
+      "category": "Clothes",
+      "generated_at": "2026-12-14T09:58:14.760977"
     }
   ],
-  "last_updated": "2026-12-14T01:37:26.173305"
+  "last_updated": "2026-12-14T09:58:14.760979"
 }
