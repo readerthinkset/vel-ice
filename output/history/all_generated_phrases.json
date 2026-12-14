@@ -27033,7 +27033,28 @@
       "transliteration": "Mér finnst þessir sokkar með röndum svo flottir.",
       "category": "Clothes",
       "generated_at": "2026-12-14T09:58:14.760977"
+    },
+    {
+      "english": "Hi, good morning—how are you today?",
+      "icelandic": "Hæ, góðan dag, hvernig hefurðu það?",
+      "transliteration": "Hæ, góðan dag, hve finnurðu það?",
+      "category": "Common Expressions",
+      "generated_at": "2026-12-14T18:24:05.821705"
+    },
+    {
+      "english": "Thanks, I really appreciate your help.",
+      "icelandic": "Takk, ég met hjálpina þína mikils.",
+      "transliteration": "Takk, ég met hjálpina þína mikils",
+      "category": "Common Expressions",
+      "generated_at": "2026-12-14T18:24:05.821717"
+    },
+    {
+      "english": "Sorry, I’m a bit lost here.",
+      "icelandic": "Fyrirgefðu, ég er aðeins týndur hérna.",
+      "transliteration": "Fyrirgefðu, ég er aðeins týndur hérna",
+      "category": "Common Expressions",
+      "generated_at": "2026-12-14T18:24:05.821718"
     }
   ],
-  "last_updated": "2026-12-14T09:58:14.760979"
+  "last_updated": "2026-12-14T18:24:05.821720"
 }
