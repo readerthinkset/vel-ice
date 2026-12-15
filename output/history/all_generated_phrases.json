@@ -27096,7 +27096,28 @@
       "transliteration": "Vonum að þú finnir tíma til að slaka á.",
       "category": "Holidays",
       "generated_at": "2026-12-15T16:00:04.036427"
+    },
+    {
+      "english": "Try once more, then let it be.",
+      "icelandic": "Reyndu einu sinni enn, svo látum það duga.",
+      "transliteration": "Rei-yndu einu sinni enn, svo lá-tum það dúga.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-15T22:33:36.624163"
+    },
+    {
+      "english": "Small practice today will pay off.",
+      "icelandic": "Smá æfing í dag borgar sig.",
+      "transliteration": "Smá æf-ing í dag borg-ar sig.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-15T22:33:36.624180"
+    },
+    {
+      "english": "Don’t quit, you’re making progress.",
+      "icelandic": "Ekki gefast upp, þú ert að ná framförum.",
+      "transliteration": "Ekki gef-ast upp, þú ert að ná fram-för-um.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-15T22:33:36.624182"
     }
   ],
-  "last_updated": "2026-12-15T16:00:04.036429"
+  "last_updated": "2026-12-15T22:33:36.624183"
 }
