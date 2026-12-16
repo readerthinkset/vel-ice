@@ -27117,7 +27117,28 @@
       "transliteration": "Ekki gef-ast upp, þú ert að ná fram-för-um.",
       "category": "Perseverance",
       "generated_at": "2026-12-15T22:33:36.624182"
+    },
+    {
+      "english": "Could you forgive me for snapping?",
+      "icelandic": "Gætirðu fyrirgefið að ég sprakk?",
+      "transliteration": "Kjetirðu fyrirgefið að ég sprakk?",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-16T04:41:45.077637"
+    },
+    {
+      "english": "I'm sorry, I let you down.",
+      "icelandic": "Fyrirgefðu, ég brugðist þér.",
+      "transliteration": "Fyrirgefðu, ég brugðist þér.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-16T04:41:45.077651"
+    },
+    {
+      "english": "I didn't mean it that way.",
+      "icelandic": "Ég meinti það ekki svona.",
+      "transliteration": "Ég meinti það ekki svona.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-16T04:41:45.077652"
     }
   ],
-  "last_updated": "2026-12-15T22:33:36.624183"
+  "last_updated": "2026-12-16T04:41:45.077654"
 }
