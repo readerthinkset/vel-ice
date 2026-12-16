@@ -27138,7 +27138,28 @@
       "transliteration": "Ég meinti það ekki svona.",
       "category": "Forgiveness",
       "generated_at": "2026-12-16T04:41:45.077652"
+    },
+    {
+      "english": "I have one pencil, just one.",
+      "icelandic": "Ég á einn blýant, bara einn.",
+      "transliteration": "ég á einn blýant, bara einn",
+      "category": "Numbers",
+      "generated_at": "2026-12-16T09:46:15.611266"
+    },
+    {
+      "english": "Bring two bottles of water, please.",
+      "icelandic": "Komdu með tvær vatnsflöskur, takk.",
+      "transliteration": "Komdu með tvær vatnsflöskur, takk",
+      "category": "Numbers",
+      "generated_at": "2026-12-16T09:46:15.611285"
+    },
+    {
+      "english": "We need three plates for dinner.",
+      "icelandic": "Við þurfum þrjá diska í kvöldmat.",
+      "transliteration": "Við þurfum þrjá diska í kvöldmat",
+      "category": "Numbers",
+      "generated_at": "2026-12-16T09:46:15.611287"
     }
   ],
-  "last_updated": "2026-12-16T04:41:45.077654"
+  "last_updated": "2026-12-16T09:46:15.611288"
 }
