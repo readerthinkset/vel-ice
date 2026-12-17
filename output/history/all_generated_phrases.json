@@ -27243,7 +27243,28 @@
       "transliteration": "Lát mig kanna tengihraðann þinn.",
       "category": "Technology",
       "generated_at": "2026-12-17T09:11:28.962255"
+    },
+    {
+      "english": "I feel a little tense right now.",
+      "icelandic": "Ég finn smá spennu núna.",
+      "transliteration": "Ég finn smá spen nu nána.",
+      "category": "Feelings",
+      "generated_at": "2026-12-17T16:20:35.030081"
+    },
+    {
+      "english": "Something feels off, and I notice.",
+      "icelandic": "Það er eitthvað skrítið, ég skynja það.",
+      "transliteration": "Það er eitthvað skrítíð, ég skynja það.",
+      "category": "Feelings",
+      "generated_at": "2026-12-17T16:20:35.030099"
+    },
+    {
+      "english": "I’m excited, but I’m trying to be calm.",
+      "icelandic": "Ég er spennt, en reyni samt að vera rólegur.",
+      "transliteration": "Ég er spennt, en reyni samt að vera rólegur.",
+      "category": "Feelings",
+      "generated_at": "2026-12-17T16:20:35.030101"
     }
   ],
-  "last_updated": "2026-12-17T09:11:28.962257"
+  "last_updated": "2026-12-17T16:20:35.030103"
 }
