@@ -27264,7 +27264,28 @@
       "transliteration": "Ég er spennt, en reyni samt að vera rólegur.",
       "category": "Feelings",
       "generated_at": "2026-12-17T16:20:35.030101"
+    },
+    {
+      "english": "How long does delivery take?",
+      "icelandic": "Hversu langan tíma tekur afhending?",
+      "transliteration": "Hversu langan tíma tekur afhending?",
+      "category": "Shopping",
+      "generated_at": "2026-12-18T01:21:31.255846"
+    },
+    {
+      "english": "Do you offer gift wrapping?",
+      "icelandic": "Bjóðið þið upp á gjafaumbúðir?",
+      "transliteration": "Bjóðið þið upp á gjafaumbúðir?",
+      "category": "Shopping",
+      "generated_at": "2026-12-18T01:21:31.255860"
+    },
+    {
+      "english": "Can I return this if it fits?",
+      "icelandic": "Get ég skilað þessu ef það passar?",
+      "transliteration": "Get ég skilað þessu ef það passar?",
+      "category": "Shopping",
+      "generated_at": "2026-12-18T01:21:31.255862"
     }
   ],
-  "last_updated": "2026-12-17T16:20:35.030103"
+  "last_updated": "2026-12-18T01:21:31.255863"
 }
