@@ -27327,7 +27327,28 @@
       "transliteration": "Ég heyri gleðina mína, vaxandi hljóðlega.",
       "category": "Joy",
       "generated_at": "2026-12-18T16:06:08.805116"
+    },
+    {
+      "english": "Do you have a room available tonight?",
+      "icelandic": "Eru einhver herbergi laus í nótt?",
+      "transliteration": "Eru einhver herbergi laus í nótt?",
+      "category": "Travel",
+      "generated_at": "2026-12-19T01:08:59.217497"
+    },
+    {
+      "english": "How much is a single bus ticket?",
+      "icelandic": "Hvað kostar stakur strætókortmiði?",
+      "transliteration": "Hvaða kostar stakur strætókortmiði?",
+      "category": "Travel",
+      "generated_at": "2026-12-19T01:08:59.217511"
+    },
+    {
+      "english": "Is breakfast included with the room?",
+      "icelandic": "Er morgunmatur innifalinn í verði herbergisins?",
+      "transliteration": "Er morgunmatur innifalinn í verði herbergisins?",
+      "category": "Travel",
+      "generated_at": "2026-12-19T01:08:59.217513"
     }
   ],
-  "last_updated": "2026-12-18T16:06:08.805119"
+  "last_updated": "2026-12-19T01:08:59.217514"
 }
