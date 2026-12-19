@@ -27369,7 +27369,28 @@
       "transliteration": "Biðið, strætóinn kemur bráðlega.",
       "category": "Time",
       "generated_at": "2026-12-19T08:52:16.841997"
+    },
+    {
+      "english": "Wash your hands, stay safe today.",
+      "icelandic": "Þvoðu hendur, vertu öruggur í dag.",
+      "transliteration": "Þvoðu hendur, vertu öruggur í dag.",
+      "category": "Health",
+      "generated_at": "2026-12-19T15:24:35.695601"
+    },
+    {
+      "english": "Warm tea helps your body relax.",
+      "icelandic": "Heitt te hjálpar líkamanum að slaka á.",
+      "transliteration": "Heitt te hjálpar líkamanum að slaka á.",
+      "category": "Health",
+      "generated_at": "2026-12-19T15:24:35.695612"
+    },
+    {
+      "english": "Take the stairs, your heart will thank you.",
+      "icelandic": "Farðu stigann, hjartað þakkar þér.",
+      "transliteration": "Farðu stigann, hjartað þakkar þér.",
+      "category": "Health",
+      "generated_at": "2026-12-19T15:24:35.695614"
     }
   ],
-  "last_updated": "2026-12-19T08:52:16.841999"
+  "last_updated": "2026-12-19T15:24:35.695616"
 }
