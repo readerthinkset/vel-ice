@@ -27348,7 +27348,28 @@
       "transliteration": "Er morgunmatur innifalinn í verði herbergisins?",
       "category": "Travel",
       "generated_at": "2026-12-19T01:08:59.217513"
+    },
+    {
+      "english": "Now, please, listen for a moment.",
+      "icelandic": "Núna, endilega, hlustaðu smástund.",
+      "transliteration": "Núna, endilega, hlustaðu smástund.",
+      "category": "Time",
+      "generated_at": "2026-12-19T08:52:16.841981"
+    },
+    {
+      "english": "Before we leave, finish this quickly.",
+      "icelandic": "Áður en við förum, kláraðu þetta fljótt.",
+      "transliteration": "Áður en við förum, kláraðu þetta fljótt.",
+      "category": "Time",
+      "generated_at": "2026-12-19T08:52:16.841995"
+    },
+    {
+      "english": "Hold on, the bus arrives soon.",
+      "icelandic": "Bíðið, strætóinn kemur bráðlega.",
+      "transliteration": "Biðið, strætóinn kemur bráðlega.",
+      "category": "Time",
+      "generated_at": "2026-12-19T08:52:16.841997"
     }
   ],
-  "last_updated": "2026-12-19T01:08:59.217514"
+  "last_updated": "2026-12-19T08:52:16.841999"
 }
