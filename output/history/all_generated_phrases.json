@@ -27432,7 +27432,28 @@
       "transliteration": "Þokan þykknar sífellt.",
       "category": "Weather",
       "generated_at": "2026-12-20T08:58:27.300510"
+    },
+    {
+      "english": "I’m breathing easier right now.",
+      "icelandic": "Ég anda auðveldara núna.",
+      "transliteration": "ég anda auðveldara núna",
+      "category": "Happiness",
+      "generated_at": "2026-12-20T15:35:29.203502"
+    },
+    {
+      "english": "Peace is coming back to me.",
+      "icelandic": "Friðurinn er að koma aftur til mín.",
+      "transliteration": "Friðurinn er að koma aftur til mín",
+      "category": "Happiness",
+      "generated_at": "2026-12-20T15:35:29.203517"
+    },
+    {
+      "english": "Everything feels lighter, somehow.",
+      "icelandic": "Allt líður léttara á einhvern hátt.",
+      "transliteration": "Allt líður léttara á einhvern hátt",
+      "category": "Happiness",
+      "generated_at": "2026-12-20T15:35:29.203520"
     }
   ],
-  "last_updated": "2026-12-20T08:58:27.300512"
+  "last_updated": "2026-12-20T15:35:29.203522"
 }
