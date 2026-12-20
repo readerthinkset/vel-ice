@@ -27390,7 +27390,28 @@
       "transliteration": "Farðu stigann, hjartað þakkar þér.",
       "category": "Health",
       "generated_at": "2026-12-19T15:24:35.695614"
+    },
+    {
+      "english": "Let’s wrap up this task neatly.",
+      "icelandic": "Við skulum ljúka þessu verki snyrtilega.",
+      "transliteration": "Við skulum ljúka þessu verki snyrtilega.",
+      "category": "Work",
+      "generated_at": "2026-12-20T00:40:49.086305"
+    },
+    {
+      "english": "Send me the latest updates, please.",
+      "icelandic": "Sendu mér nýjustu uppfærslurnar, takk fyrir.",
+      "transliteration": "Sendu mér nýjustu uppfærslurnar, takk fyrir.",
+      "category": "Work",
+      "generated_at": "2026-12-20T00:40:49.086318"
+    },
+    {
+      "english": "Quick check, then we move on.",
+      "icelandic": "Stutt yfirferð, svo förum við áfram.",
+      "transliteration": "Stutt yfirferð, svo förum við áfram.",
+      "category": "Work",
+      "generated_at": "2026-12-20T00:40:49.086320"
     }
   ],
-  "last_updated": "2026-12-19T15:24:35.695616"
+  "last_updated": "2026-12-20T00:40:49.086322"
 }
