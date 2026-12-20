@@ -27411,7 +27411,28 @@
       "transliteration": "Stutt yfirferð, svo förum við áfram.",
       "category": "Work",
       "generated_at": "2026-12-20T00:40:49.086320"
+    },
+    {
+      "english": "It’s raining steadily right now.",
+      "icelandic": "Það rignir jafnt og þétt núna.",
+      "transliteration": "Það rignir jaft og þétt núna.",
+      "category": "Weather",
+      "generated_at": "2026-12-20T08:58:27.300493"
+    },
+    {
+      "english": "The rain has stopped for now.",
+      "icelandic": "Það hefur hætt að rigna í bili.",
+      "transliteration": "Það hefur hætt að rigna í bili.",
+      "category": "Weather",
+      "generated_at": "2026-12-20T08:58:27.300509"
+    },
+    {
+      "english": "The mist is getting thicker.",
+      "icelandic": "Þokan þykknar sífellt.",
+      "transliteration": "Þokan þykknar sífellt.",
+      "category": "Weather",
+      "generated_at": "2026-12-20T08:58:27.300510"
     }
   ],
-  "last_updated": "2026-12-20T00:40:49.086322"
+  "last_updated": "2026-12-20T08:58:27.300512"
 }
