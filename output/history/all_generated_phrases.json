@@ -27453,7 +27453,28 @@
       "transliteration": "Allt líður léttara á einhvern hátt",
       "category": "Happiness",
       "generated_at": "2026-12-20T15:35:29.203520"
+    },
+    {
+      "english": "Help, there’s a fire in my room!",
+      "icelandic": "Hjálp, það er eldur í herberginu!",
+      "transliteration": "Hjálp, það er eldur í herberginu!",
+      "category": "Emergency",
+      "generated_at": "2026-12-21T01:04:37.433857"
+    },
+    {
+      "english": "Stop, water is rising fast here!",
+      "icelandic": "Stoppa, vatnið hækkar hratt hér!",
+      "transliteration": "Stopp-a, vatnið hækkar hratt hér!",
+      "category": "Emergency",
+      "generated_at": "2026-12-21T01:04:37.433869"
+    },
+    {
+      "english": "Please move back, this is dangerous!",
+      "icelandic": "Vinsamlegast farið aðeins aftur, þetta er hættulegt!",
+      "transliteration": "Vinsamlegast farið aðeins aftur, þetta er hættulegt!",
+      "category": "Emergency",
+      "generated_at": "2026-12-21T01:04:37.433871"
     }
   ],
-  "last_updated": "2026-12-20T15:35:29.203522"
+  "last_updated": "2026-12-21T01:04:37.433873"
 }
