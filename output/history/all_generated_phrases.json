@@ -27495,7 +27495,28 @@
       "transliteration": "Andaðu inn, slepptu spennunni.",
       "category": "Positive Life",
       "generated_at": "2026-12-21T10:00:56.773969"
+    },
+    {
+      "english": "Thank you for your steady support.",
+      "icelandic": "Takk fyrir þinn stöðuga stuðning.",
+      "transliteration": "Takk fyrír þinn stöðuga stuðningur",
+      "category": "Gratitude",
+      "generated_at": "2026-12-21T19:42:05.156138"
+    },
+    {
+      "english": "I really appreciate your kindness.",
+      "icelandic": "Ég þakka þína góðvild af öllu hjarta.",
+      "transliteration": "ég þakka þína góðvild af öllu hjarta",
+      "category": "Gratitude",
+      "generated_at": "2026-12-21T19:42:05.156154"
+    },
+    {
+      "english": "Your help made a big difference.",
+      "icelandic": "Hjálpin þín skiptir miklu.",
+      "transliteration": "Hjálpin þín skiptir miklu",
+      "category": "Gratitude",
+      "generated_at": "2026-12-21T19:42:05.156156"
     }
   ],
-  "last_updated": "2026-12-21T10:00:56.773971"
+  "last_updated": "2026-12-21T19:42:05.156158"
 }
