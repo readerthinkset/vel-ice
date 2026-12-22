@@ -27558,7 +27558,28 @@
       "transliteration": "Taktu næstu vinstri beygju, takk.",
       "category": "Directions",
       "generated_at": "2026-12-22T09:47:53.716647"
+    },
+    {
+      "english": "I can do hard things today.",
+      "icelandic": "Ég get gert erfiða hluti í dag.",
+      "transliteration": "Eg get gert erfiða hluti í dag",
+      "category": "Strength",
+      "generated_at": "2026-12-22T17:50:33.570920"
+    },
+    {
+      "english": "Stay strong, even when it's tough.",
+      "icelandic": "Vertu sterk, jafnvel þegar erfiðlegt er.",
+      "transliteration": "Vertu sterk, jafnvel þegar erfiðlegt er",
+      "category": "Strength",
+      "generated_at": "2026-12-22T17:50:33.570935"
+    },
+    {
+      "english": "My legs keep me going forward.",
+      "icelandic": "Fæturnir halda mér áfram.",
+      "transliteration": "Fæturnir halda mér áfram",
+      "category": "Strength",
+      "generated_at": "2026-12-22T17:50:33.570936"
     }
   ],
-  "last_updated": "2026-12-22T09:47:53.716649"
+  "last_updated": "2026-12-22T17:50:33.570939"
 }
