@@ -27516,7 +27516,28 @@
       "transliteration": "Hjálpin þín skiptir miklu",
       "category": "Gratitude",
       "generated_at": "2026-12-21T19:42:05.156156"
+    },
+    {
+      "english": "I feel safe with you beside me.",
+      "icelandic": "Ég finn mig öruggan með þér við hliðina.",
+      "transliteration": "Ég finn mig öruggan með þér við hliðina.",
+      "category": "Relationships",
+      "generated_at": "2026-12-22T03:13:22.439761"
+    },
+    {
+      "english": "Your support means everything to me.",
+      "icelandic": "Stuðningur þinn skiptir mig öllu máli.",
+      "transliteration": "Stuðningur þinn skiptir mig öllu máli.",
+      "category": "Relationships",
+      "generated_at": "2026-12-22T03:13:22.439775"
+    },
+    {
+      "english": "We understand each other without speaking.",
+      "icelandic": "Við skiljum hvort annað án orða.",
+      "transliteration": "Við skiljum hvort annað án orða.",
+      "category": "Relationships",
+      "generated_at": "2026-12-22T03:13:22.439777"
     }
   ],
-  "last_updated": "2026-12-21T19:42:05.156158"
+  "last_updated": "2026-12-22T03:13:22.439778"
 }
