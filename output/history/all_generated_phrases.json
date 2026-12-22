@@ -27537,7 +27537,28 @@
       "transliteration": "Við skiljum hvort annað án orða.",
       "category": "Relationships",
       "generated_at": "2026-12-22T03:13:22.439777"
+    },
+    {
+      "english": "Go this way, then slow down.",
+      "icelandic": "Farðu þessa leið, og svo hægðu á þér.",
+      "transliteration": "Farðu þessa leið, og svo hægðu á þér.",
+      "category": "Directions",
+      "generated_at": "2026-12-22T09:47:53.716629"
+    },
+    {
+      "english": "Stop here, then look around.",
+      "icelandic": "Stoppaðu hérna, og líttu í kringum þig.",
+      "transliteration": "Stoppaðu hérna, og líttu í kringum þig.",
+      "category": "Directions",
+      "generated_at": "2026-12-22T09:47:53.716645"
+    },
+    {
+      "english": "Take the next left, please.",
+      "icelandic": "Taktu næstu vinstri beygju, takk.",
+      "transliteration": "Taktu næstu vinstri beygju, takk.",
+      "category": "Directions",
+      "generated_at": "2026-12-22T09:47:53.716647"
     }
   ],
-  "last_updated": "2026-12-22T03:13:22.439778"
+  "last_updated": "2026-12-22T09:47:53.716649"
 }
