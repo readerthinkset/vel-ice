@@ -27600,7 +27600,28 @@
       "transliteration": "Hvað kostar þetta, endilega?",
       "category": "Common Expressions",
       "generated_at": "2026-12-23T02:04:42.787985"
+    },
+    {
+      "english": "Take a sweater, the weather changes fast.",
+      "icelandic": "Taktu jakka, veðrið breytist hratt.",
+      "transliteration": "TAK-tu YAH-ka, VE-ðrið BYE-tist HRATT.",
+      "category": "Culture",
+      "generated_at": "2026-12-23T09:30:55.014353"
+    },
+    {
+      "english": "Don’t forget your hat in wind.",
+      "icelandic": "Ekki gleyma hattinum í vindinum.",
+      "transliteration": "EK-ki GLEIM-a HAT-tin-um í VIN-din-um.",
+      "category": "Culture",
+      "generated_at": "2026-12-23T09:30:55.014368"
+    },
+    {
+      "english": "Try a salty snack by the sea.",
+      "icelandic": "Prófaðu saltan snarl við sjóinn.",
+      "transliteration": "PROH-fa-du SAL-tan SNARL VIÐ SYO-inn.",
+      "category": "Culture",
+      "generated_at": "2026-12-23T09:30:55.014369"
     }
   ],
-  "last_updated": "2026-12-23T02:04:42.787987"
+  "last_updated": "2026-12-23T09:30:55.014371"
 }
