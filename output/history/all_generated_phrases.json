@@ -27579,7 +27579,28 @@
       "transliteration": "Fæturnir halda mér áfram",
       "category": "Strength",
       "generated_at": "2026-12-22T17:50:33.570936"
+    },
+    {
+      "english": "Please, is there parking nearby?",
+      "icelandic": "Má ég fá að vita um bílastæði í nágrenninu?",
+      "transliteration": "Má ég fá að vita um bílastæði í nágrenninu?",
+      "category": "Common Expressions",
+      "generated_at": "2026-12-23T02:04:42.787970"
+    },
+    {
+      "english": "I’m hungry, what do you recommend?",
+      "icelandic": "Ég er svangur, hvað mælir þú með?",
+      "transliteration": "Ég er svangur, hvað mælir þú með?",
+      "category": "Common Expressions",
+      "generated_at": "2026-12-23T02:04:42.787984"
+    },
+    {
+      "english": "How much does this cost, please?",
+      "icelandic": "Hvað kostar þetta, endilega?",
+      "transliteration": "Hvað kostar þetta, endilega?",
+      "category": "Common Expressions",
+      "generated_at": "2026-12-23T02:04:42.787985"
     }
   ],
-  "last_updated": "2026-12-22T17:50:33.570939"
+  "last_updated": "2026-12-23T02:04:42.787987"
 }
