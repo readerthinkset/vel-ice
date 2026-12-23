@@ -27621,7 +27621,28 @@
       "transliteration": "PROH-fa-du SAL-tan SNARL VIÐ SYO-inn.",
       "category": "Culture",
       "generated_at": "2026-12-23T09:30:55.014369"
+    },
+    {
+      "english": "Great job, keep talking in Icelandic.",
+      "icelandic": "Frábært, haltu áfram að tala á íslensku.",
+      "transliteration": "Fraabært haltu áfram að tala a islensku",
+      "category": "Success",
+      "generated_at": "2026-12-23T17:04:40.102011"
+    },
+    {
+      "english": "You’re improving, step in again.",
+      "icelandic": "Þú ert að batna, reyndu aftur.",
+      "transliteration": "Thu ert ad batna, reyndu aftur",
+      "category": "Success",
+      "generated_at": "2026-12-23T17:04:40.102029"
+    },
+    {
+      "english": "Nice effort, I can hear progress.",
+      "icelandic": "Frábær viðleitni, ég heyri framfarir.",
+      "transliteration": "Fraabær vidleitni eg heyrði framfarir",
+      "category": "Success",
+      "generated_at": "2026-12-23T17:04:40.102031"
     }
   ],
-  "last_updated": "2026-12-23T09:30:55.014371"
+  "last_updated": "2026-12-23T17:04:40.102032"
 }
