@@ -27684,7 +27684,28 @@
       "transliteration": "Þú lærir hraðar með þolinmóðum endurtekningum.",
       "category": "Perseverance",
       "generated_at": "2026-12-24T09:46:36.774446"
+    },
+    {
+      "english": "I’m sorry, I hurt you.",
+      "icelandic": "Ég er miður mín, ég særði þig.",
+      "transliteration": "Jæg er miður mín, eg særði þig",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-24T17:04:44.577390"
+    },
+    {
+      "english": "Please forgive me, I didn’t mean it.",
+      "icelandic": "Fyrirgefðu mér, ég meinti ekki.",
+      "transliteration": "Fyrirgefðu mér, eg meinti ekki",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-24T17:04:44.577405"
+    },
+    {
+      "english": "I understand, and I’m sorry.",
+      "icelandic": "Ég skil, og ég biðst afsökunar.",
+      "transliteration": "ég skil, og eg biðst afsökunar",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-24T17:04:44.577407"
     }
   ],
-  "last_updated": "2026-12-24T09:46:36.774448"
+  "last_updated": "2026-12-24T17:04:44.577408"
 }
