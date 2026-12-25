@@ -27747,7 +27747,28 @@
       "transliteration": "Fyrirgefðu fljótt, og hjartað léttist.",
       "category": "Wisdom",
       "generated_at": "2026-12-25T09:49:31.881482"
+    },
+    {
+      "english": "I want something warm for dinner tonight.",
+      "icelandic": "Mig langar í eitthvað hlýtt í kvöldmat.",
+      "transliteration": "Mig langar í eitthvað hlytt í kvöldmat",
+      "category": "Food",
+      "generated_at": "2026-12-25T17:06:54.365486"
+    },
+    {
+      "english": "Can I get a bowl of stew?",
+      "icelandic": "Get ég fengið skál af plokkfiski?",
+      "transliteration": "Get ég fengið skál af plokkfiski",
+      "category": "Food",
+      "generated_at": "2026-12-25T17:06:54.365501"
+    },
+    {
+      "english": "Please bring me a rye roll.",
+      "icelandic": "Vinsamlegast komdu með rúgbrauðsbrauð.",
+      "transliteration": "Vinsamlega leggðu með rúgbrauðsbrauð",
+      "category": "Food",
+      "generated_at": "2026-12-25T17:06:54.365503"
     }
   ],
-  "last_updated": "2026-12-25T09:49:31.881484"
+  "last_updated": "2026-12-25T17:06:54.365504"
 }
