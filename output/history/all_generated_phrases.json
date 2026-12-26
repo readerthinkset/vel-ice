@@ -27768,7 +27768,28 @@
       "transliteration": "Vinsamlega leggðu með rúgbrauðsbrauð",
       "category": "Food",
       "generated_at": "2026-12-25T17:06:54.365503"
+    },
+    {
+      "english": "Could you restart my laptop, please?",
+      "icelandic": "Geturðu endurræst fartölvuna mína, vinsamlegast?",
+      "transliteration": "Geturðu endur ræst far-tölvuna mína, vinsamlegast?",
+      "category": "Technology",
+      "generated_at": "2026-12-26T02:11:01.275494"
+    },
+    {
+      "english": "I’ll connect my device to Bluetooth.",
+      "icelandic": "Ég tengi tækið mitt við Bluetooth.",
+      "transliteration": "Ég tengi tækið mitt við Bluetooth.",
+      "category": "Technology",
+      "generated_at": "2026-12-26T02:11:01.275509"
+    },
+    {
+      "english": "Where’s the charging cable for this?",
+      "icelandic": "Hvar er hleðslusnúran fyrir þetta?",
+      "transliteration": "Hvar er hleðslu snúran fyrir þetta?",
+      "category": "Technology",
+      "generated_at": "2026-12-26T02:11:01.275510"
     }
   ],
-  "last_updated": "2026-12-25T17:06:54.365504"
+  "last_updated": "2026-12-26T02:11:01.275512"
 }
