@@ -27789,7 +27789,28 @@
       "transliteration": "Hvar er hleðslu snúran fyrir þetta?",
       "category": "Technology",
       "generated_at": "2026-12-26T02:11:01.275510"
+    },
+    {
+      "english": "This sweater looks great on you.",
+      "icelandic": "Þessi peysa lítur vel út á þér.",
+      "transliteration": "Þessi peysa litur vel út á þér.",
+      "category": "Clothes",
+      "generated_at": "2026-12-26T09:21:22.621366"
+    },
+    {
+      "english": "The button feels sturdy, it won’t slip.",
+      "icelandic": "Nappinn finnst traustur, hann sleppur ekki.",
+      "transliteration": "Nappinn finnst traustur, hann sleppur ekki.",
+      "category": "Clothes",
+      "generated_at": "2026-12-26T09:21:22.621379"
+    },
+    {
+      "english": "This dress moves nicely when you walk.",
+      "icelandic": "Þessi kjóll hreyfist fallega þegar þú gengur.",
+      "transliteration": "Þessi kjóll hreyfist fallega þegar þú gengur.",
+      "category": "Clothes",
+      "generated_at": "2026-12-26T09:21:22.621381"
     }
   ],
-  "last_updated": "2026-12-26T02:11:01.275512"
+  "last_updated": "2026-12-26T09:21:22.621384"
 }
