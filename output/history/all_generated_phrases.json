@@ -27873,7 +27873,28 @@
       "transliteration": "Þú þarft ekki að flýta þér, við höfum tíma.",
       "category": "Kindness",
       "generated_at": "2026-12-27T09:46:05.268338"
+    },
+    {
+      "english": "I feel peaceful, like everything slows down.",
+      "icelandic": "Mér finnst friður, eins og allt róist.",
+      "transliteration": "MER finnst friður, eins og AULt róist.",
+      "category": "Feelings",
+      "generated_at": "2026-12-27T16:51:07.123057"
+    },
+    {
+      "english": "A bit of worry crawls in, quietly.",
+      "icelandic": "Smá áhyggja skríður inn, hljótt.",
+      "transliteration": "SMÁ áhyggja skríður INN, hjóOtt.",
+      "category": "Feelings",
+      "generated_at": "2026-12-27T16:51:07.123071"
+    },
+    {
+      "english": "I’m relieved, finally catching my breath.",
+      "icelandic": "Ég er léttur, loksins að ná andanum.",
+      "transliteration": "JEG er LÉttur, loksins að ná andanum.",
+      "category": "Feelings",
+      "generated_at": "2026-12-27T16:51:07.123073"
     }
   ],
-  "last_updated": "2026-12-27T09:46:05.268340"
+  "last_updated": "2026-12-27T16:51:07.123075"
 }
