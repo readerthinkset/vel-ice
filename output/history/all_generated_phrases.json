@@ -27915,7 +27915,28 @@
       "transliteration": "Ég ber saman bankagjöld áður en ég vel.",
       "category": "Finance",
       "generated_at": "2026-12-28T02:01:09.640500"
+    },
+    {
+      "english": "Hope finds you, even quietly.",
+      "icelandic": "Vonin finnur þig, jafnvel hljóðlega.",
+      "transliteration": "Vonin finnur þig, jafn-vel hljóðlega.",
+      "category": "Hope",
+      "generated_at": "2026-12-28T10:46:18.359314"
+    },
+    {
+      "english": "Stay with me, this feeling.",
+      "icelandic": "Vertu hjá mér, þessa tilfinningu.",
+      "transliteration": "Vertu hjá mér, þessa tilfinningu.",
+      "category": "Hope",
+      "generated_at": "2026-12-28T10:46:18.359326"
+    },
+    {
+      "english": "Tomorrow can be better, really.",
+      "icelandic": "Morgundagurinn getur orðið betri, sannarlega.",
+      "transliteration": "Morgundagurinn getur orðið betri, sannarlega.",
+      "category": "Hope",
+      "generated_at": "2026-12-28T10:46:18.359328"
     }
   ],
-  "last_updated": "2026-12-28T02:01:09.640502"
+  "last_updated": "2026-12-28T10:46:18.359330"
 }
