@@ -27894,7 +27894,28 @@
       "transliteration": "JEG er LÉttur, loksins að ná andanum.",
       "category": "Feelings",
       "generated_at": "2026-12-27T16:51:07.123073"
+    },
+    {
+      "english": "I check my account balance each day.",
+      "icelandic": "Ég tékka á stöðunni á hverjum degi.",
+      "transliteration": "Ég tékka á stöðunni á hverjum degi.",
+      "category": "Finance",
+      "generated_at": "2026-12-28T02:01:09.640479"
+    },
+    {
+      "english": "I set up automatic bill payments today.",
+      "icelandic": "Ég setti upp sjálfvirkar greiðslur reikninga í dag.",
+      "transliteration": "Ég setti upp sjálfvirkar greiðslur reikninga í dag.",
+      "category": "Finance",
+      "generated_at": "2026-12-28T02:01:09.640498"
+    },
+    {
+      "english": "I compare bank fees before choosing.",
+      "icelandic": "Ég ber saman bankagjöld áður en ég vel.",
+      "transliteration": "Ég ber saman bankagjöld áður en ég vel.",
+      "category": "Finance",
+      "generated_at": "2026-12-28T02:01:09.640500"
     }
   ],
-  "last_updated": "2026-12-27T16:51:07.123075"
+  "last_updated": "2026-12-28T02:01:09.640502"
 }
