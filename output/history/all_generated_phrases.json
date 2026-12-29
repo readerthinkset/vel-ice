@@ -27978,7 +27978,28 @@
       "transliteration": "Segðu það sem þú mei-nar, ró-lega.",
       "category": "Courage",
       "generated_at": "2026-12-29T04:11:30.448734"
+    },
+    {
+      "english": "Hang on, I’m almost ready.",
+      "icelandic": "Bíddu, ég er næstum tilbúin.",
+      "transliteration": "Biðdu, ég er næstum tilbúin.",
+      "category": "Time",
+      "generated_at": "2026-12-29T10:23:32.334464"
+    },
+    {
+      "english": "Just a second, please, one moment.",
+      "icelandic": "Einn andartak, takk, bara eitt augnablik.",
+      "transliteration": "Einn andartak, takk, bara eitt augnablik.",
+      "category": "Time",
+      "generated_at": "2026-12-29T10:23:32.334479"
+    },
+    {
+      "english": "Please wait here for me.",
+      "icelandic": "Vinsamlegast bíddu hérna fyrir mig.",
+      "transliteration": "Vinsamlega bíddu hérna fyrir mig.",
+      "category": "Time",
+      "generated_at": "2026-12-29T10:23:32.334480"
     }
   ],
-  "last_updated": "2026-12-29T04:11:30.448736"
+  "last_updated": "2026-12-29T10:23:32.334482"
 }
