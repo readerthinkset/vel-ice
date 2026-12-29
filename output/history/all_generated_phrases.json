@@ -27999,7 +27999,28 @@
       "transliteration": "Vinsamlega bíddu hérna fyrir mig.",
       "category": "Time",
       "generated_at": "2026-12-29T10:23:32.334480"
+    },
+    {
+      "english": "Where can I buy a bus pass?",
+      "icelandic": "Hvar get ég keypt strætómiða?",
+      "transliteration": "Hvar get ég keypt strætómiða?",
+      "category": "Travel",
+      "generated_at": "2026-12-29T17:46:00.282657"
+    },
+    {
+      "english": "How do I get to the harbor?",
+      "icelandic": "Hvernig kemst ég að hafninni?",
+      "transliteration": "Hvernig kemst ég að hafninni?",
+      "category": "Travel",
+      "generated_at": "2026-12-29T17:46:00.282672"
+    },
+    {
+      "english": "Is there a grocery store nearby?",
+      "icelandic": "Er matvöruverslun nálægt hér?",
+      "transliteration": "Er matvöruverslun nálægt hér?",
+      "category": "Travel",
+      "generated_at": "2026-12-29T17:46:00.282673"
     }
   ],
-  "last_updated": "2026-12-29T10:23:32.334482"
+  "last_updated": "2026-12-29T17:46:00.282675"
 }
