@@ -28020,7 +28020,28 @@
       "transliteration": "Er matvöruverslun nálægt hér?",
       "category": "Travel",
       "generated_at": "2026-12-29T17:46:00.282673"
+    },
+    {
+      "english": "Take a breath, then continue calmly.",
+      "icelandic": "Taktu andann, svo haldið rólega áfram.",
+      "transliteration": "Taktu andann, svo haltu rólega áfram.",
+      "category": "Patience",
+      "generated_at": "2026-12-30T02:34:48.210057"
+    },
+    {
+      "english": "Stay calm, things will shift soon.",
+      "icelandic": "Vertu rólegur, hlutirnir breytast brátt.",
+      "transliteration": "Vertu rólegur, hlutirnir breytast brátt.",
+      "category": "Patience",
+      "generated_at": "2026-12-30T02:34:48.210069"
+    },
+    {
+      "english": "Not yet, but it’s coming.",
+      "icelandic": "Ekki enn, en þetta er að koma.",
+      "transliteration": "Ekki enn, en þetta er að koma.",
+      "category": "Patience",
+      "generated_at": "2026-12-30T02:34:48.210071"
     }
   ],
-  "last_updated": "2026-12-29T17:46:00.282675"
+  "last_updated": "2026-12-30T02:34:48.210072"
 }
