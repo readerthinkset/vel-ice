@@ -28104,7 +28104,28 @@
       "transliteration": "Færðu þig hægt til, haltu jafnvægi.",
       "category": "Balance",
       "generated_at": "2026-12-31T02:23:45.704125"
+    },
+    {
+      "english": "Say the sentence, then pause briefly.",
+      "icelandic": "Segðu setninguna, svo taktu stutta hlé.",
+      "transliteration": "Segðu setninguna, svo taktu stutta hlé",
+      "category": "Purpose",
+      "generated_at": "2026-12-31T10:06:20.918844"
+    },
+    {
+      "english": "Repeat after me, and keep smiling.",
+      "icelandic": "Endurtaktu eftir mér, og haltu brosi.",
+      "transliteration": "Endur-taktu eftir mér, og haltu bro-si",
+      "category": "Purpose",
+      "generated_at": "2026-12-31T10:06:20.918859"
+    },
+    {
+      "english": "Write it down, then speak it aloud.",
+      "icelandic": "Skrifaðu niður, svo segðu það upphátt.",
+      "transliteration": "Skrifaðu niður, svo segðu það upp-hátt",
+      "category": "Purpose",
+      "generated_at": "2026-12-31T10:06:20.918861"
     }
   ],
-  "last_updated": "2026-12-31T02:23:45.704126"
+  "last_updated": "2026-12-31T10:06:20.918862"
 }
