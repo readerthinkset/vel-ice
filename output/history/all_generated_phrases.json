@@ -28083,7 +28083,28 @@
       "transliteration": "Endurskrifaðu þetta, ef þér finnst það rangt.",
       "category": "Creativity",
       "generated_at": "2026-12-30T17:31:02.301406"
+    },
+    {
+      "english": "Breathe in slowly, stand steady.",
+      "icelandic": "Andaðu hægt inn, stattu stöðug.",
+      "transliteration": "Anðaðu hægt inn, stattu stöðug.",
+      "category": "Balance",
+      "generated_at": "2026-12-31T02:23:45.704109"
+    },
+    {
+      "english": "Exhale, relax your jaw, stay balanced.",
+      "icelandic": "Andaðu út, slakaðu á kjálkanum.",
+      "transliteration": "Anðaðu út, slakaðu á kjálkanum.",
+      "category": "Balance",
+      "generated_at": "2026-12-31T02:23:45.704123"
+    },
+    {
+      "english": "Slowly shift, keep your balance centered.",
+      "icelandic": "Færðu þig hægt til, haltu jafnvægi.",
+      "transliteration": "Færðu þig hægt til, haltu jafnvægi.",
+      "category": "Balance",
+      "generated_at": "2026-12-31T02:23:45.704125"
     }
   ],
-  "last_updated": "2026-12-30T17:31:02.301407"
+  "last_updated": "2026-12-31T02:23:45.704126"
 }
