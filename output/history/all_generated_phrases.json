@@ -28125,7 +28125,28 @@
       "transliteration": "Skrifaðu niður, svo segðu það upp-hátt",
       "category": "Purpose",
       "generated_at": "2026-12-31T10:06:20.918861"
+    },
+    {
+      "english": "Thank you for your help today, really.",
+      "icelandic": "Takk fyrir hjálpina í dag, virkilega.",
+      "transliteration": "Takk fyrir hjálpina í dag, virkilega.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-31T18:16:00.467363"
+    },
+    {
+      "english": "I’m grateful, that you checked in.",
+      "icelandic": "Ég er þakklát, að þú hafðir samband.",
+      "transliteration": "Ég er þakklát, að þú hafðir samband.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-31T18:16:00.467378"
+    },
+    {
+      "english": "That was kind of you, thank you.",
+      "icelandic": "Það var góðmennska af þér, takk.",
+      "transliteration": "Það var góðmennska af þér, takk.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-31T18:16:00.467380"
     }
   ],
-  "last_updated": "2026-12-31T10:06:20.918862"
+  "last_updated": "2026-12-31T18:16:00.467382"
 }
