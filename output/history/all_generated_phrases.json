@@ -28188,7 +28188,28 @@
       "transliteration": "Vertu staðfastur, jafnvel þótt röddin skjálfi.",
       "category": "Strength",
       "generated_at": "2027-01-01T10:37:02.421041"
+    },
+    {
+      "english": "My smile comes easy today, somehow.",
+      "icelandic": "Brosið mitt kemur auðveldlega í dag, einhvern veginn.",
+      "transliteration": "BRO-siÐ MITT KO-mer auð-vel-dlega í DAG, einhvern VEG-inn.",
+      "category": "Joy",
+      "generated_at": "2027-01-01T17:58:25.089374"
+    },
+    {
+      "english": "I feel happy, even with little things.",
+      "icelandic": "Ég er hamingjusöm, jafnvel með smáu hlutunum.",
+      "transliteration": "ÉG er ha-ming-ju-söm, jafn-vel með smá-u HLU-tun-um.",
+      "category": "Joy",
+      "generated_at": "2027-01-01T17:58:25.089392"
+    },
+    {
+      "english": "Coffee smells great, and I grin.",
+      "icelandic": "Kaffið lyktar dásamlega, og ég brosa.",
+      "transliteration": "KAF-fiÐ LYK-tar dás-a-me-lega, og ÉG BRO-sa.",
+      "category": "Joy",
+      "generated_at": "2027-01-01T17:58:25.089393"
     }
   ],
-  "last_updated": "2027-01-01T10:37:02.421043"
+  "last_updated": "2027-01-01T17:58:25.089395"
 }
