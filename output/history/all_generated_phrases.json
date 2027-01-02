@@ -28230,7 +28230,28 @@
       "transliteration": "Veldu ávexti, fáðu meiri orku",
       "category": "Health",
       "generated_at": "2027-01-02T02:34:18.615157"
+    },
+    {
+      "english": "Is this seat free, by any chance?",
+      "icelandic": "Er þessi sæti laust, ef til vill?",
+      "transliteration": "Er þessi sæti laust, ef til vill?",
+      "category": "Common Expressions",
+      "generated_at": "2027-01-02T09:51:34.858635"
+    },
+    {
+      "english": "How much is it, exactly, please?",
+      "icelandic": "Hvað kostar það nákvæmlega, takk?",
+      "transliteration": "Hva 'kostar það nákvæmlega, takk?",
+      "category": "Common Expressions",
+      "generated_at": "2027-01-02T09:51:34.858653"
+    },
+    {
+      "english": "Sorry, I dropped it, my bad.",
+      "icelandic": "Af s***, ég ejdi það, fyrirgefðu.",
+      "transliteration": "Af sök, ég ejdi það, fyrirgefðu.",
+      "category": "Common Expressions",
+      "generated_at": "2027-01-02T09:51:34.858655"
     }
   ],
-  "last_updated": "2027-01-02T02:34:18.615159"
+  "last_updated": "2027-01-02T09:51:34.858657"
 }
