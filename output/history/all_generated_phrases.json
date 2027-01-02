@@ -28251,7 +28251,28 @@
       "transliteration": "Af sök, ég ejdi það, fyrirgefðu.",
       "category": "Common Expressions",
       "generated_at": "2027-01-02T09:51:34.858655"
+    },
+    {
+      "english": "Say it slowly, then build speed.",
+      "icelandic": "Segðu þetta hægt, svo flýtirðu.",
+      "transliteration": "Segðu þetta hægt, svo flýtiru.",
+      "category": "Education",
+      "generated_at": "2027-01-02T16:48:08.990968"
+    },
+    {
+      "english": "Today, practice two sentences with me.",
+      "icelandic": "Æfðu tvær setningar með mér í dag.",
+      "transliteration": "æfðu tvær setningar með mér í dag.",
+      "category": "Education",
+      "generated_at": "2027-01-02T16:48:08.990981"
+    },
+    {
+      "english": "Use simple words, they work well.",
+      "icelandic": "Notaðu einföld orð, þau duga.",
+      "transliteration": "Notaðu einföld orð, þau duga.",
+      "category": "Education",
+      "generated_at": "2027-01-02T16:48:08.990984"
     }
   ],
-  "last_updated": "2027-01-02T09:51:34.858657"
+  "last_updated": "2027-01-02T16:48:08.990986"
 }
