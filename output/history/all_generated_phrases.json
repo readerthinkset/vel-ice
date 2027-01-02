@@ -28209,7 +28209,28 @@
       "transliteration": "KAF-fiÐ LYK-tar dás-a-me-lega, og ÉG BRO-sa.",
       "category": "Joy",
       "generated_at": "2027-01-01T17:58:25.089393"
+    },
+    {
+      "english": "Drink water, stay alert all day.",
+      "icelandic": "Drekktu vatn, haltu þér vakandi allan daginn.",
+      "transliteration": "Drekktu vatn, haltu þér vakandi allan daginn",
+      "category": "Health",
+      "generated_at": "2027-01-02T02:34:18.615141"
+    },
+    {
+      "english": "Take a warm shower, feel lighter.",
+      "icelandic": "Taktu heita sturtu, líður léttara.",
+      "transliteration": "Taktu heita sturtu, líður léttara",
+      "category": "Health",
+      "generated_at": "2027-01-02T02:34:18.615156"
+    },
+    {
+      "english": "Choose fruit, boost your energy.",
+      "icelandic": "Veldu ávexti, fáðu meiri orku.",
+      "transliteration": "Veldu ávexti, fáðu meiri orku",
+      "category": "Health",
+      "generated_at": "2027-01-02T02:34:18.615157"
     }
   ],
-  "last_updated": "2027-01-01T17:58:25.089395"
+  "last_updated": "2027-01-02T02:34:18.615159"
 }
